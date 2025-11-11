@@ -1,0 +1,78 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* example of overflow in css */
+        
+        .container {
+            margin:100px;
+            width: 900px;
+            height: 600px;
+            position: relative;
+            background-color:wheat;
+            display: flex;
+            /* flex-direction: row; */
+            /* flex-direction:row-reverse; */
+            /* flex-direction:column; */
+            /* flex-direction: column-reverse; */
+            /* flex-wrap: wrap; */
+            /* align-items: center; */
+            /* justify-content: center; */
+            
+            gap: 1px;
+           /* justify-content: space-between;*/
+           /*justify-content: space-evenly;*/
+            /* justify-content:space-around ; */
+            /* justify-content: end; */
+            justify-content: right;
+        }
+        .child {
+            width: 100px;
+            height: 100px;
+            margin: 1px;
+            
+            
+            color: white;
+            font-weight: bold;
+        }
+        .child1 {
+            background-color: red;
+            /* position: absolute; */
+            box-shadow: inset 0 0 10px black;
+            /* position:absolute; */
+            top:150px;
+            left:150px;
+           
+            
+        }
+        .child2 {
+            background-color: green;
+             
+            
+        }
+        .child3 {
+            background-color: white;
+            color: black;
+        }
+        .child4 {
+            background-color: orange;
+        }
+        .child5 {
+            background-color: purple;
+        }
+    </style>
+
+</head>
+<body>
+    <section class="container">
+        <div class="child child1">child 1</div>
+        <div class="child child2">child 2</div>     
+        <div class="child child3">child 3</div>
+        <div class="child child4">child 4</div>
+        <div class="child child5">child 5</div>
+    </section>
+</body>
+</html>

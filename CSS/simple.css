@@ -1,0 +1,16 @@
+#demo{
+    color: blueviolet;
+    background-color: chocolate;
+}
+.test{
+    color:purple;
+    background-color: cornflowerblue;
+    width: 120px;
+    height: 120px;
+}
+.test1{
+    color: whitesmoke;
+    width: 100px;
+    height: 132px;
+    font-family: cursive;
+}

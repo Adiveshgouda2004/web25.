@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            width: 400px;
+            height: 290px;
+            background-color: aqua;
+            transition-duration: 4s;
+        }
+     .container:hover{
+        background-color: rgb(8,11,232 );
+        width: 600px;
+     }
+        .items:hover{
+        width: 500px;
+      }
+       .items {
+         width: 250px;
+         height: 100px;
+         background-color: blueviolet;
+         color: aliceblue;
+         margin: 2.5px;
+          transition-duration: 3s ;
+       }
+       .item{
+        transition-timing-function: linear;
+       }
+        
+       .item{
+        transition-timing-function: ease;
+       }
+        
+       .item{
+        transition-timing-function: ease-in;
+       }
+        
+       .item{
+        transition-timing-function: ease-out;
+       }
+        
+       .item{
+        transition-timing-function: ease-in-out;
+       }
+       .items:hover{
+        width: 500px;
+       }
+    </style>
+</head>
+<body>
+        <div class="container"></div>
+    div <items class="item1">linear</items>
+    div <items class="item2">ease</items>
+    div <items class="item3">ease-in</items>
+    div <items class="item4">ease-out</items>
+    div <items class="item5">ease-in-out</items>
+
+</body>
+</html>
